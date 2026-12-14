@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-13T10:00:12.045649+00:00",
+  "generated_at": "2026-12-14T01:48:11.346761+00:00",
   "stores": {
     "shinsegae": {
       "store_id": "shinsegae",
       "store_name": "신세계V",
-      "generated_at": "2026-12-13T10:00:11.676295+00:00",
-      "total_runs": 1882,
+      "generated_at": "2026-12-14T01:48:11.004293+00:00",
+      "total_runs": 1883,
       "first_collected": "2026-04-17T06:22:16.787782+00:00",
-      "last_collected": "2026-12-13T09:59:35.984086+00:00",
+      "last_collected": "2026-12-14T01:47:35.325204+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17424,16 +17424,21 @@
           "collected_at": "2026-12-13T09:59:35.984086+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-14T01:47:35.325204+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "hyundai": {
       "store_id": "hyundai",
       "store_name": "현대백화점",
-      "generated_at": "2026-12-13T10:00:11.750782+00:00",
-      "total_runs": 1882,
+      "generated_at": "2026-12-14T01:48:11.067467+00:00",
+      "total_runs": 1883,
       "first_collected": "2026-04-17T06:22:16.788156+00:00",
-      "last_collected": "2026-12-13T09:59:35.984357+00:00",
+      "last_collected": "2026-12-14T01:47:35.325372+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -27754,16 +27759,21 @@
           "collected_at": "2026-12-13T09:59:35.984357+00:00",
           "products": 0,
           "promotions": 9
+        },
+        {
+          "collected_at": "2026-12-14T01:47:35.325372+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "lotte": {
       "store_id": "lotte",
       "store_name": "롯데온",
-      "generated_at": "2026-12-13T10:00:11.913108+00:00",
-      "total_runs": 1882,
+      "generated_at": "2026-12-14T01:48:11.217764+00:00",
+      "total_runs": 1883,
       "first_collected": "2026-04-17T06:22:16.789258+00:00",
-      "last_collected": "2026-12-13T09:59:35.984513+00:00",
+      "last_collected": "2026-12-14T01:47:35.325654+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -232770,6 +232780,11 @@
         },
         {
           "collected_at": "2026-12-13T09:59:35.984513+00:00",
+          "products": 0,
+          "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-14T01:47:35.325654+00:00",
           "products": 0,
           "promotions": 0
         }
