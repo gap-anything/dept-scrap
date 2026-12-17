@@ -1,10 +1,10 @@
 {
   "store_id": "shinsegae",
   "store_name": "신세계V",
-  "generated_at": "2026-12-17T12:50:16.161032+00:00",
-  "total_runs": 1890,
+  "generated_at": "2026-12-17T18:21:32.376345+00:00",
+  "total_runs": 1891,
   "first_collected": "2026-04-17T06:22:16.787782+00:00",
-  "last_collected": "2026-12-17T12:49:40.551035+00:00",
+  "last_collected": "2026-12-17T18:20:56.504897+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -17459,6 +17459,11 @@
     },
     {
       "collected_at": "2026-12-17T12:49:40.551035+00:00",
+      "products": 0,
+      "promotions": 0
+    },
+    {
+      "collected_at": "2026-12-17T18:20:56.504897+00:00",
       "products": 0,
       "promotions": 0
     }
