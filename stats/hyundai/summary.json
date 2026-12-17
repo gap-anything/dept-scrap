@@ -1,10 +1,10 @@
 {
   "store_id": "hyundai",
   "store_name": "현대백화점",
-  "generated_at": "2026-12-17T05:37:41.641577+00:00",
-  "total_runs": 1889,
+  "generated_at": "2026-12-17T12:50:16.224816+00:00",
+  "total_runs": 1890,
   "first_collected": "2026-04-17T06:22:16.788156+00:00",
-  "last_collected": "2026-12-17T05:37:05.314973+00:00",
+  "last_collected": "2026-12-17T12:49:40.551275+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -21,48 +21,48 @@
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_grocery.png?SF=webp&AO=1",
         "first_seen": "2026-04-17T06:22:16.788156+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1732
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1733
       },
       {
         "title": "뷰티관",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_beauty.png?SF=webp&AO=1",
         "first_seen": "2026-04-17T06:22:16.788156+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1732
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1733
       },
       {
         "title": "이머징관",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_attag(1).png?SF=webp&AO=1",
         "first_seen": "2026-04-17T06:22:16.788156+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1732
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1733
       },
       {
         "title": "리빙관",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_living.png?SF=webp&AO=1",
         "first_seen": "2026-04-17T06:22:16.788156+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1732
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1733
       },
       {
         "title": "컨템패션관",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_edit.png?SF=webp&AO=1",
         "first_seen": "2026-05-20T10:02:27.157269+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1556
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1557
       },
       {
         "title": "키즈관",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/Kids_Home.png?SF=webp&AO=1",
         "first_seen": "2026-05-26T01:27:45.841497+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 1504
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 1505
       },
       {
         "title": "레져관",
@@ -77,8 +77,8 @@
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/active.png?SF=webp&AO=1",
         "first_seen": "2026-08-25T01:46:24.648798+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 476
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 477
       },
       {
         "title": "추석 2026",
@@ -581,16 +581,16 @@
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/HiHi Gift Guide 진입점.gif?SF=webp&AO=1",
         "first_seen": "2026-12-06T16:34:32.574853+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 17
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 18
       },
       {
         "title": "HiHi 기프트 가이드",
         "link": "",
         "image": "https://image.thehyundai.com/dp/ModuBanner/HiHi Gift Guide_Img.png?SF=webp&AO=1",
         "first_seen": "2026-12-06T23:13:33.232818+00:00",
-        "last_seen": "2026-12-17T05:37:05.314973+00:00",
-        "appear_count": 16
+        "last_seen": "2026-12-17T12:49:40.551275+00:00",
+        "appear_count": 17
       },
       {
         "title": "FW 트렌드 픽",
@@ -10358,6 +10358,11 @@
     },
     {
       "collected_at": "2026-12-17T05:37:05.314973+00:00",
+      "products": 0,
+      "promotions": 9
+    },
+    {
+      "collected_at": "2026-12-17T12:49:40.551275+00:00",
       "products": 0,
       "promotions": 9
     }
