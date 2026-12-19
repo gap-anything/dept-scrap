@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-19T19:06:23.196655+00:00",
+  "generated_at": "2026-12-19T22:31:56.290146+00:00",
   "stores": {
     "shinsegae": {
       "store_id": "shinsegae",
       "store_name": "신세계V",
-      "generated_at": "2026-12-19T19:06:22.811329+00:00",
-      "total_runs": 1901,
+      "generated_at": "2026-12-19T22:31:55.990339+00:00",
+      "total_runs": 1902,
       "first_collected": "2026-04-17T06:22:16.787782+00:00",
-      "last_collected": "2026-12-19T19:05:46.956220+00:00",
+      "last_collected": "2026-12-19T22:31:20.304252+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17519,16 +17519,21 @@
           "collected_at": "2026-12-19T19:05:46.956220+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-19T22:31:20.304252+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "hyundai": {
       "store_id": "hyundai",
       "store_name": "현대백화점",
-      "generated_at": "2026-12-19T19:06:22.888773+00:00",
-      "total_runs": 1901,
+      "generated_at": "2026-12-19T22:31:56.051762+00:00",
+      "total_runs": 1902,
       "first_collected": "2026-04-17T06:22:16.788156+00:00",
-      "last_collected": "2026-12-19T19:05:46.956392+00:00",
+      "last_collected": "2026-12-19T22:31:20.304419+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17538,7 +17543,7 @@
       },
       "promotions": {
         "unique_total": 112,
-        "avg_per_run": 8.4,
+        "avg_per_run": 8.3,
         "all": [
           {
             "title": "현대식품관",
@@ -27944,16 +27949,21 @@
           "collected_at": "2026-12-19T19:05:46.956392+00:00",
           "products": 0,
           "promotions": 9
+        },
+        {
+          "collected_at": "2026-12-19T22:31:20.304419+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "lotte": {
       "store_id": "lotte",
       "store_name": "롯데온",
-      "generated_at": "2026-12-19T19:06:23.083821+00:00",
-      "total_runs": 1901,
+      "generated_at": "2026-12-19T22:31:56.181858+00:00",
+      "total_runs": 1902,
       "first_collected": "2026-04-17T06:22:16.789258+00:00",
-      "last_collected": "2026-12-19T19:05:46.957060+00:00",
+      "last_collected": "2026-12-19T22:31:20.305076+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -233055,6 +233065,11 @@
         },
         {
           "collected_at": "2026-12-19T19:05:46.957060+00:00",
+          "products": 0,
+          "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-19T22:31:20.305076+00:00",
           "products": 0,
           "promotions": 0
         }
