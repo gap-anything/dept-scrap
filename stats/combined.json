@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-23T15:43:19.268092+00:00",
+  "generated_at": "2026-12-23T21:14:59.769009+00:00",
   "stores": {
     "shinsegae": {
       "store_id": "shinsegae",
       "store_name": "신세계V",
-      "generated_at": "2026-12-23T15:43:18.900824+00:00",
-      "total_runs": 1917,
+      "generated_at": "2026-12-23T21:14:59.322750+00:00",
+      "total_runs": 1918,
       "first_collected": "2026-04-17T06:22:16.787782+00:00",
-      "last_collected": "2026-12-23T15:42:43.274134+00:00",
+      "last_collected": "2026-12-23T21:14:23.532133+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17599,16 +17599,21 @@
           "collected_at": "2026-12-23T15:42:43.274134+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-23T21:14:23.532133+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "hyundai": {
       "store_id": "hyundai",
       "store_name": "현대백화점",
-      "generated_at": "2026-12-23T15:43:18.973595+00:00",
-      "total_runs": 1917,
+      "generated_at": "2026-12-23T21:14:59.415252+00:00",
+      "total_runs": 1918,
       "first_collected": "2026-04-17T06:22:16.788156+00:00",
-      "last_collected": "2026-12-23T15:42:43.274306+00:00",
+      "last_collected": "2026-12-23T21:14:23.532406+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17625,48 +17630,48 @@
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_grocery.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1756
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1757
           },
           {
             "title": "뷰티관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_beauty.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1756
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1757
           },
           {
             "title": "이머징관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_attag(1).png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1756
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1757
           },
           {
             "title": "리빙관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_living.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1756
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1757
           },
           {
             "title": "컨템패션관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_edit.png?SF=webp&AO=1",
             "first_seen": "2026-05-20T10:02:27.157269+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1580
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1581
           },
           {
             "title": "키즈관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/Kids_Home.png?SF=webp&AO=1",
             "first_seen": "2026-05-26T01:27:45.841497+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 1528
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 1529
           },
           {
             "title": "레져관",
@@ -17681,8 +17686,8 @@
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/active.png?SF=webp&AO=1",
             "first_seen": "2026-08-25T01:46:24.648798+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
-            "appear_count": 500
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 501
           },
           {
             "title": "추석 2026",
@@ -18261,6 +18266,14 @@
             "appear_count": 13
           },
           {
+            "title": "홀리데이위크",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/holiday week_Img.png?SF=webp&AO=1",
+            "first_seen": "2026-12-20T17:57:19.737207+00:00",
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 13
+          },
+          {
             "title": "홈파티위크",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/home party week 전문관 바로가기.gif?SF=webp&AO=1",
@@ -18274,14 +18287,6 @@
             "image": "https://image.thehyundai.com/dp/psm/2026/11/27/103026/home party Week_Img.png?SF=webp&AO=1",
             "first_seen": "2026-11-29T18:12:29.897140+00:00",
             "last_seen": "2026-12-06T07:15:02.163638+00:00",
-            "appear_count": 12
-          },
-          {
-            "title": "홀리데이위크",
-            "link": "",
-            "image": "https://image.thehyundai.com/dp/ModuBanner/holiday week_Img.png?SF=webp&AO=1",
-            "first_seen": "2026-12-20T17:57:19.737207+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
             "appear_count": 12
           },
           {
@@ -18373,19 +18378,19 @@
             "appear_count": 7
           },
           {
+            "title": "홀리데이룩",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/animation-1797474722880.gif?SF=webp&AO=1",
+            "first_seen": "2026-12-22T06:27:11.966801+00:00",
+            "last_seen": "2026-12-23T21:14:23.532406+00:00",
+            "appear_count": 7
+          },
+          {
             "title": "모델 홍태준",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/tj_profile_cap.png?SF=webp&AO=1",
             "first_seen": "2026-07-06T20:10:08.456265+00:00",
             "last_seen": "2026-07-09T05:47:32.060242+00:00",
-            "appear_count": 6
-          },
-          {
-            "title": "홀리데이룩",
-            "link": "",
-            "image": "https://image.thehyundai.com/dp/ModuBanner/animation-1797474722880.gif?SF=webp&AO=1",
-            "first_seen": "2026-12-22T06:27:11.966801+00:00",
-            "last_seen": "2026-12-23T15:42:43.274306+00:00",
             "appear_count": 6
           },
           {
@@ -28136,16 +28141,21 @@
           "collected_at": "2026-12-23T15:42:43.274306+00:00",
           "products": 0,
           "promotions": 9
+        },
+        {
+          "collected_at": "2026-12-23T21:14:23.532406+00:00",
+          "products": 0,
+          "promotions": 9
         }
       ]
     },
     "lotte": {
       "store_id": "lotte",
       "store_name": "롯데온",
-      "generated_at": "2026-12-23T15:43:19.143519+00:00",
-      "total_runs": 1917,
+      "generated_at": "2026-12-23T21:14:59.612842+00:00",
+      "total_runs": 1918,
       "first_collected": "2026-04-17T06:22:16.789258+00:00",
-      "last_collected": "2026-12-23T15:42:43.274813+00:00",
+      "last_collected": "2026-12-23T21:14:23.532621+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -28155,7 +28165,7 @@
       },
       "promotions": {
         "unique_total": 24448,
-        "avg_per_run": 38.7,
+        "avg_per_run": 38.6,
         "all": [
           {
             "title": "슈즈",
@@ -233327,6 +233337,11 @@
         },
         {
           "collected_at": "2026-12-23T15:42:43.274813+00:00",
+          "products": 0,
+          "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-23T21:14:23.532621+00:00",
           "products": 0,
           "promotions": 0
         }
