@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-27T10:04:21.294067+00:00",
+  "generated_at": "2026-12-27T16:59:38.915760+00:00",
   "stores": {
     "shinsegae": {
       "store_id": "shinsegae",
       "store_name": "신세계V",
-      "generated_at": "2026-12-27T10:04:20.935594+00:00",
-      "total_runs": 1933,
+      "generated_at": "2026-12-27T16:59:38.375962+00:00",
+      "total_runs": 1934,
       "first_collected": "2026-04-17T06:22:16.787782+00:00",
-      "last_collected": "2026-12-27T10:03:45.121698+00:00",
+      "last_collected": "2026-12-27T16:59:02.474088+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17679,16 +17679,21 @@
           "collected_at": "2026-12-27T10:03:45.121698+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-27T16:59:02.474088+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "hyundai": {
       "store_id": "hyundai",
       "store_name": "현대백화점",
-      "generated_at": "2026-12-27T10:04:21.001446+00:00",
-      "total_runs": 1933,
+      "generated_at": "2026-12-27T16:59:38.497228+00:00",
+      "total_runs": 1934,
       "first_collected": "2026-04-17T06:22:16.788156+00:00",
-      "last_collected": "2026-12-27T10:03:45.122358+00:00",
+      "last_collected": "2026-12-27T16:59:02.474844+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17697,7 +17702,7 @@
         "new_products": []
       },
       "promotions": {
-        "unique_total": 116,
+        "unique_total": 118,
         "avg_per_run": 8.3,
         "all": [
           {
@@ -17705,48 +17710,48 @@
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_grocery.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1767
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1768
           },
           {
             "title": "뷰티관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_beauty.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1767
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1768
           },
           {
             "title": "이머징관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_attag(1).png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1767
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1768
           },
           {
             "title": "리빙관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_living.png?SF=webp&AO=1",
             "first_seen": "2026-04-17T06:22:16.788156+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1767
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1768
           },
           {
             "title": "컨템패션관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/feed_ic_edit.png?SF=webp&AO=1",
             "first_seen": "2026-05-20T10:02:27.157269+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1591
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1592
           },
           {
             "title": "키즈관",
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/Kids_Home.png?SF=webp&AO=1",
             "first_seen": "2026-05-26T01:27:45.841497+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 1539
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1540
           },
           {
             "title": "레져관",
@@ -17761,8 +17766,8 @@
             "link": "",
             "image": "https://image.thehyundai.com/dp/ModuBanner/active.png?SF=webp&AO=1",
             "first_seen": "2026-08-25T01:46:24.648798+00:00",
-            "last_seen": "2026-12-26T23:33:15.974922+00:00",
-            "appear_count": 511
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 512
           },
           {
             "title": "추석 2026",
@@ -18627,9 +18632,42 @@
             "first_seen": "2026-10-27T10:55:11.937419+00:00",
             "last_seen": "2026-10-27T10:55:11.937419+00:00",
             "appear_count": 1
+          },
+          {
+            "title": "뉴이어위크",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027 진입점.gif?SF=webp&AO=1",
+            "first_seen": "2026-12-27T16:59:02.474844+00:00",
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1
+          },
+          {
+            "title": "HiHi 2027",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027_Img.png?SF=webp&AO=1",
+            "first_seen": "2026-12-27T16:59:02.474844+00:00",
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1
           }
         ],
-        "new_promotions": []
+        "new_promotions": [
+          {
+            "title": "뉴이어위크",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027 진입점.gif?SF=webp&AO=1",
+            "first_seen": "2026-12-27T16:59:02.474844+00:00",
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1
+          },
+          {
+            "title": "HiHi 2027",
+            "link": "",
+            "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027_Img.png?SF=webp&AO=1",
+            "first_seen": "2026-12-27T16:59:02.474844+00:00",
+            "last_seen": "2026-12-27T16:59:02.474844+00:00",
+            "appear_count": 1
+          }
+        ]
       },
       "run_history": [
         {
@@ -28296,16 +28334,21 @@
           "collected_at": "2026-12-27T10:03:45.122358+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-27T16:59:02.474844+00:00",
+          "products": 0,
+          "promotions": 9
         }
       ]
     },
     "lotte": {
       "store_id": "lotte",
       "store_name": "롯데온",
-      "generated_at": "2026-12-27T10:04:21.162423+00:00",
-      "total_runs": 1933,
+      "generated_at": "2026-12-27T16:59:38.740825+00:00",
+      "total_runs": 1934,
       "first_collected": "2026-04-17T06:22:16.789258+00:00",
-      "last_collected": "2026-12-27T10:03:45.122590+00:00",
+      "last_collected": "2026-12-27T16:59:02.475190+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -233567,6 +233610,11 @@
         },
         {
           "collected_at": "2026-12-27T10:03:45.122590+00:00",
+          "products": 0,
+          "promotions": 0
+        },
+        {
+          "collected_at": "2026-12-27T16:59:02.475190+00:00",
           "products": 0,
           "promotions": 0
         }
