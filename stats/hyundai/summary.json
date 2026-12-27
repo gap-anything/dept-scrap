@@ -1,10 +1,10 @@
 {
   "store_id": "hyundai",
   "store_name": "현대백화점",
-  "generated_at": "2026-12-27T02:54:56.700614+00:00",
-  "total_runs": 1932,
+  "generated_at": "2026-12-27T10:04:21.001446+00:00",
+  "total_runs": 1933,
   "first_collected": "2026-04-17T06:22:16.788156+00:00",
-  "last_collected": "2026-12-27T02:54:20.837904+00:00",
+  "last_collected": "2026-12-27T10:03:45.122358+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -10605,6 +10605,11 @@
     },
     {
       "collected_at": "2026-12-27T02:54:20.837904+00:00",
+      "products": 0,
+      "promotions": 0
+    },
+    {
+      "collected_at": "2026-12-27T10:03:45.122358+00:00",
       "products": 0,
       "promotions": 0
     }
