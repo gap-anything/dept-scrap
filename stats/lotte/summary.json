@@ -1,10 +1,10 @@
 {
   "store_id": "lotte",
   "store_name": "롯데온",
-  "generated_at": "2026-12-28T09:41:12.709628+00:00",
-  "total_runs": 1937,
+  "generated_at": "2026-12-28T20:46:49.814809+00:00",
+  "total_runs": 1938,
   "first_collected": "2026-04-17T06:22:16.789258+00:00",
-  "last_collected": "2026-12-28T09:40:36.637533+00:00",
+  "last_collected": "2026-12-28T20:46:13.769242+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -14,7 +14,7 @@
   },
   "promotions": {
     "unique_total": 24448,
-    "avg_per_run": 38.3,
+    "avg_per_run": 38.2,
     "all": [
       {
         "title": "슈즈",
@@ -205286,6 +205286,11 @@
     },
     {
       "collected_at": "2026-12-28T09:40:36.637533+00:00",
+      "products": 0,
+      "promotions": 0
+    },
+    {
+      "collected_at": "2026-12-28T20:46:13.769242+00:00",
       "products": 0,
       "promotions": 0
     }
