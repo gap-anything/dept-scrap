@@ -1,10 +1,10 @@
 {
   "store_id": "hyundai",
   "store_name": "현대백화점",
-  "generated_at": "2026-12-28T01:38:00.114008+00:00",
-  "total_runs": 1936,
+  "generated_at": "2026-12-28T09:41:12.506183+00:00",
+  "total_runs": 1937,
   "first_collected": "2026-04-17T06:22:16.788156+00:00",
-  "last_collected": "2026-12-28T01:37:24.198763+00:00",
+  "last_collected": "2026-12-28T09:40:36.636560+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -961,24 +961,7 @@
         "appear_count": 1
       }
     ],
-    "new_promotions": [
-      {
-        "title": "뉴이어위크",
-        "link": "",
-        "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027 진입점.gif?SF=webp&AO=1",
-        "first_seen": "2026-12-27T16:59:02.474844+00:00",
-        "last_seen": "2026-12-27T21:24:25.347686+00:00",
-        "appear_count": 2
-      },
-      {
-        "title": "HiHi 2027",
-        "link": "",
-        "image": "https://image.thehyundai.com/dp/ModuBanner/Ready 2027_Img.png?SF=webp&AO=1",
-        "first_seen": "2026-12-27T16:59:02.474844+00:00",
-        "last_seen": "2026-12-27T21:24:25.347686+00:00",
-        "appear_count": 2
-      }
-    ]
+    "new_promotions": []
   },
   "run_history": [
     {
@@ -10658,6 +10641,11 @@
     },
     {
       "collected_at": "2026-12-28T01:37:24.198763+00:00",
+      "products": 0,
+      "promotions": 0
+    },
+    {
+      "collected_at": "2026-12-28T09:40:36.636560+00:00",
       "products": 0,
       "promotions": 0
     }
