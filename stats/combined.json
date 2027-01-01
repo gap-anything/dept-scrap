@@ -1,13 +1,13 @@
 {
-  "generated_at": "2026-12-31T20:11:00.348349+00:00",
+  "generated_at": "2027-01-01T01:37:28.266322+00:00",
   "stores": {
     "shinsegae": {
       "store_id": "shinsegae",
       "store_name": "신세계V",
-      "generated_at": "2026-12-31T20:10:59.804177+00:00",
-      "total_runs": 1948,
+      "generated_at": "2027-01-01T01:37:27.907632+00:00",
+      "total_runs": 1949,
       "first_collected": "2026-04-17T06:22:16.787782+00:00",
-      "last_collected": "2026-12-31T20:10:23.914878+00:00",
+      "last_collected": "2027-01-01T01:36:52.239083+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -17754,16 +17754,21 @@
           "collected_at": "2026-12-31T20:10:23.914878+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2027-01-01T01:36:52.239083+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "hyundai": {
       "store_id": "hyundai",
       "store_name": "현대백화점",
-      "generated_at": "2026-12-31T20:10:59.925406+00:00",
-      "total_runs": 1948,
+      "generated_at": "2027-01-01T01:37:27.974502+00:00",
+      "total_runs": 1949,
       "first_collected": "2026-04-17T06:22:16.788156+00:00",
-      "last_collected": "2026-12-31T20:10:23.915565+00:00",
+      "last_collected": "2027-01-01T01:36:52.239965+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -28462,16 +28467,21 @@
           "collected_at": "2026-12-31T20:10:23.915565+00:00",
           "products": 0,
           "promotions": 0
+        },
+        {
+          "collected_at": "2027-01-01T01:36:52.239965+00:00",
+          "products": 0,
+          "promotions": 0
         }
       ]
     },
     "lotte": {
       "store_id": "lotte",
       "store_name": "롯데온",
-      "generated_at": "2026-12-31T20:11:00.171677+00:00",
-      "total_runs": 1948,
+      "generated_at": "2027-01-01T01:37:28.134281+00:00",
+      "total_runs": 1949,
       "first_collected": "2026-04-17T06:22:16.789258+00:00",
-      "last_collected": "2026-12-31T20:10:23.916498+00:00",
+      "last_collected": "2027-01-01T01:36:52.240621+00:00",
       "products": {
         "unique_total": 0,
         "avg_per_run": 0.0,
@@ -28481,7 +28491,7 @@
       },
       "promotions": {
         "unique_total": 24448,
-        "avg_per_run": 38.1,
+        "avg_per_run": 38.0,
         "all": [
           {
             "title": "슈즈",
@@ -233808,6 +233818,11 @@
         },
         {
           "collected_at": "2026-12-31T20:10:23.916498+00:00",
+          "products": 0,
+          "promotions": 0
+        },
+        {
+          "collected_at": "2027-01-01T01:36:52.240621+00:00",
           "products": 0,
           "promotions": 0
         }
