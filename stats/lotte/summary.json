@@ -1,10 +1,10 @@
 {
   "store_id": "lotte",
   "store_name": "롯데온",
-  "generated_at": "2027-01-01T01:37:28.134281+00:00",
-  "total_runs": 1949,
+  "generated_at": "2027-01-01T09:39:11.675472+00:00",
+  "total_runs": 1950,
   "first_collected": "2026-04-17T06:22:16.789258+00:00",
-  "last_collected": "2027-01-01T01:36:52.240621+00:00",
+  "last_collected": "2027-01-01T09:38:35.731526+00:00",
   "products": {
     "unique_total": 0,
     "avg_per_run": 0.0,
@@ -205346,6 +205346,11 @@
     },
     {
       "collected_at": "2027-01-01T01:36:52.240621+00:00",
+      "products": 0,
+      "promotions": 0
+    },
+    {
+      "collected_at": "2027-01-01T09:38:35.731526+00:00",
       "products": 0,
       "promotions": 0
     }
